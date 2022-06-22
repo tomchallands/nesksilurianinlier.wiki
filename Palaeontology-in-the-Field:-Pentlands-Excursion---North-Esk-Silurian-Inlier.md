@@ -6,3 +6,5 @@ The excursion handout and fossil identification can be found [here](https://gith
 
 A separate online excursion guide can be found [here](http://earthwise.bgs.ac.uk/index.php/North_Esk_Inlier,_River_North_Esk_-_an_excursion).
 
+Gary Robertson's PhD map of all sampled localities in the North Esk Silurian Inlier can be found [here](https://github.com/tomchallands/nesksilurianinlier/blob/main/RobertsonNEInlierMap.pdf).
+
