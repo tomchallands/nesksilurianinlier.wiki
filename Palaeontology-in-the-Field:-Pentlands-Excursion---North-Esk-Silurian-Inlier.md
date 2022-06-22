@@ -8,3 +8,5 @@ A separate online excursion guide can be found [here](http://earthwise.bgs.ac.uk
 
 Gary Robertson's PhD map of all sampled localities in the North Esk Silurian Inlier can be found [here](https://github.com/tomchallands/nesksilurianinlier/blob/main/RobertsonNEInlierMap.pdf).
 
+A recent review article of one of the collections of material from the Pentland Hills can be found [here](https://palaeo-electronica.org/content/2019/2472-scottish-silurian-fauna). It provides a good oversight of the variety of fossils that can be found but by no means covers everything that has been found.
+
